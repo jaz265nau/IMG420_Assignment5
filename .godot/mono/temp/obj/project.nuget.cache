@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "aEFXMgp+EBc=",
+  "success": true,
+  "projectFilePath": "/Users/jdon/Downloads/Assignment5_Godot/Assignment5_Rendering_Physics.csproj",
+  "expectedPackageFiles": [
+    "/Users/jdon/.nuget/packages/godot.sourcegenerators/4.5.0/godot.sourcegenerators.4.5.0.nupkg.sha512",
+    "/Users/jdon/.nuget/packages/godotsharp/4.5.0/godotsharp.4.5.0.nupkg.sha512",
+    "/Users/jdon/.nuget/packages/godotsharpeditor/4.5.0/godotsharpeditor.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}

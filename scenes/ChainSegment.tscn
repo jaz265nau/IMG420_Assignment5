@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3]
+
+[sub_resource type="RectangleShape2D" id=1]
+size = Vector2(20, 10)
+
+[node name="ChainSegment" type="RigidBody2D"]
+gravity_scale = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource(1)
+
+[node name="ColorRect" type="ColorRect" parent="."]
+position = Vector2(-10, -5)
+size = Vector2(20, 10)
+color = Color(0.6, 0.8, 1.0, 1.0)

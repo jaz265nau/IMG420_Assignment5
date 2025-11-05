@@ -1,0 +1,37 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/ParticleController.cs" id=1]
+[ext_resource type="Script" path="res://scripts/PhysicsChain.cs" id=2]
+[ext_resource type="Script" path="res://scripts/LaserDetector.cs" id=3]
+[ext_resource type="PackedScene" path="res://scenes/Player.tscn" id=4]
+[ext_resource type="PackedScene" path="res://scenes/ChainSegment.tscn" id=5]
+
+[sub_resource type="ParticleProcessMaterial" id=1]
+initial_velocity_min = 60.0
+initial_velocity_max = 120.0
+spread = 180.0
+gravity = Vector3(0, 0, 0)
+emission_shape = 1
+emission_box_extents = Vector3(16, 8, 0)
+
+[node name="Main" type="Node2D"]
+
+[node name="ParticleSystem" type="GPUParticles2D" parent="."]
+script = ExtResource(1)
+position = Vector2(160, -40)
+process_material = SubResource(1)
+
+[node name="PhysicsDemo" type="Node2D" parent="."]
+script = ExtResource(2)
+position = Vector2(0, 120)
+ChainSegments = 6
+SegmentDistance = 30.0
+SegmentScene = ExtResource(5)
+
+[node name="LaserSystem" type="Node2D" parent="."]
+script = ExtResource(3)
+position = Vector2(-200, 0)
+PlayerPath = NodePath("../Player")
+
+[node name="Player" parent="." instance=ExtResource(4)]
+position = Vector2(-50, 0)

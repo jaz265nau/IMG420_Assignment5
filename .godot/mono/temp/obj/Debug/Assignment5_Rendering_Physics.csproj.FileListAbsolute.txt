@@ -1,0 +1,12 @@
+/Users/jdon/Downloads/Assignment5_Polished/.godot/mono/temp/obj/Debug/Assignment5_Rendering_Physics.csproj.AssemblyReference.cache
+/Users/jdon/Downloads/Assignment5_Polished/.godot/mono/temp/obj/Debug/Assignment5_Rendering_Physics.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jdon/Downloads/Assignment5_Polished/.godot/mono/temp/obj/Debug/Assignment5_Rendering_Physics.AssemblyInfoInputs.cache
+/Users/jdon/Downloads/Assignment5_Polished/.godot/mono/temp/obj/Debug/Assignment5_Rendering_Physics.AssemblyInfo.cs
+/Users/jdon/Downloads/Assignment5_Polished/.godot/mono/temp/obj/Debug/Assignment5_Rendering_Physics.csproj.CoreCompileInputs.cache
+/Users/jdon/Downloads/Assignment5_Polished/.godot/mono/temp/bin/Debug/Assignment5_Rendering_Physics.deps.json
+/Users/jdon/Downloads/Assignment5_Polished/.godot/mono/temp/bin/Debug/Assignment5_Rendering_Physics.dll
+/Users/jdon/Downloads/Assignment5_Polished/.godot/mono/temp/bin/Debug/Assignment5_Rendering_Physics.pdb
+/Users/jdon/Downloads/Assignment5_Polished/.godot/mono/temp/obj/Debug/Assignment5_Rendering_Physics.dll
+/Users/jdon/Downloads/Assignment5_Polished/.godot/mono/temp/obj/Debug/refint/Assignment5_Rendering_Physics.dll
+/Users/jdon/Downloads/Assignment5_Polished/.godot/mono/temp/obj/Debug/Assignment5_Rendering_Physics.pdb
+/Users/jdon/Downloads/Assignment5_Polished/.godot/mono/temp/obj/Debug/ref/Assignment5_Rendering_Physics.dll

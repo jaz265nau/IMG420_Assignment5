@@ -1,0 +1,14 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1762307971
+README.md::TextFile::-1::1762332522::0::1::::<><><>0<>0<><>::
+::res://scenes/::1762307509
+ChainSegment.tscn::PackedScene::-1::1762332522::0::1::::<><><>0<>0<><>::
+Main.tscn::PackedScene::-1::1762332522::0::1::::<><><>0<>0<><>::res://scripts/ParticleController.cs<>res://scripts/PhysicsChain.cs<>res://scripts/LaserDetector.cs<>res://scenes/Player.tscn<>res://scenes/ChainSegment.tscn
+Player.tscn::PackedScene::-1::1762332522::0::1::::<><><>0<>0<><>::
+::res://scripts/::1762307569
+LaserDetector.cs::CSharpScript::5367825892165850554::1762307925::0::1::::<><><>0<>0<><>::
+ParticleController.cs::CSharpScript::7768252613527179598::1762307912::0::1::::<><><>0<>0<><>::
+PhysicsChain.cs::CSharpScript::6816592584237688813::1762332522::0::1::::<><><>0<>0<><>::
+Player.cs::CSharpScript::350418135492567396::1762332522::0::1::::<><><>0<>0<><>::
+::res://shaders/::1762307569
+custom_particle.gdshader::Shader::1831756176620110167::1762332522::0::1::::<><><>0<>0<><>::
